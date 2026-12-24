@@ -18,7 +18,12 @@
 ## Install
 
 ```bash
-pip install numpy scipy matplotlib click
+pip install haql-moho
+```
+
+For a development install from a clone:
+
+```bash
 pip install -e .
 ```
 
