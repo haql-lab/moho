@@ -153,4 +153,4 @@ Where G is the sensitivity matrix, L is the first-order difference operator (smo
 
 ## License
 
-MIT License. See `LICENSE`.
+MIT. See [LICENSE](LICENSE).

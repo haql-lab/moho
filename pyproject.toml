@@ -3,13 +3,13 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "moho"
+name = "haql-moho"
 version = "0.1.0"
 description = "Gravity & Magnetic Potential-Fields Inversion Toolkit"
 readme = "README.md"
-license = {text = "MIT"}
+license = {file = "LICENSE"}
 authors = [
-    {name = "Moho Geophysics", email = "team@moho-geophysics.com"},
+    {name = "haql"},
 ]
 requires-python = ">=3.9"
 dependencies = [
@@ -31,9 +31,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/moho-geophysics/moho"
-Documentation = "https://moho-geophysics.github.io"
-Source = "https://github.com/moho-geophysics/moho"
+Homepage = "https://github.com/haql-lab/moho"
+Documentation = "https://github.com/haql-lab/moho"
+Source = "https://github.com/haql-lab/moho"
 
 [project.scripts]
 moho = "moho.cli:cli"
